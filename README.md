@@ -78,7 +78,7 @@ Check App screenshots here
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/your-username/SyncMe.git
+   git clone https://github.com/Dozzeyy/SyncMe.git
    cd SyncMe
    ```
 
